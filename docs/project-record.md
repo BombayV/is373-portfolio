@@ -51,3 +51,5 @@ At a 390 by 844 browser viewport, the course-planner card and links remained rea
 Changed: added this release record and actual checks. Next: learner reads the portfolio on a phone and reports whether the project and contact links are usable.
 
 Learner feedback in this chat: “I would just move the top links into a hamburger with sidebar.” AI implemented a mobile menu button and right-side modal navigation. Hosted AI retest at 390 × 844 verified keyboard opening, focus in the dialog, Work navigation with automatic close, Escape and focus return, and no horizontal overflow. Versioned asset links corrected a stale-stylesheet problem found during retest. A learner phone retest of the changed menu remains pending.
+
+Learner follow-up after the sidebar change: “Sidebar looks good now.” This confirms approval of its appearance. The learner did not separately report navigation or closing behavior; those results above are AI browser checks.

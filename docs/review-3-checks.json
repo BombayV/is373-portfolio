@@ -69,6 +69,11 @@
       "aria-expanded tracks open and closed states"
     ],
     "cache_fix": "Versioned stylesheet and script links load the new design for returning browsers",
-    "physical_phone_retest": "Pending learner report"
+    "physical_phone_retest": "Learner approved appearance; device and navigation behavior not separately stated",
+    "learner_follow_up": {
+      "quote": "Sidebar looks good now.",
+      "establishes": "Learner approval of appearance",
+      "navigation_and_close": "AI browser checks; no separate learner report"
+    }
   }
 }
