@@ -31,3 +31,11 @@ Build November 24; Checked Release December 3; Improve December 10. Actual human
 - Changed: hosted the [portfolio foundation](https://portfolio.bombayv.com/) for an early-career application engineering reviewer. It has an introduction, Work/Approach/Contact navigation, a RAG case study, prior Studio work, and a labeled group case study placeholder.
 - Checked: public HTTPS and AI browser checks at desktop and mobile widths; see [Build evidence](build-evidence.json). No detailed learner browser observation or peer feedback is claimed.
 - Next: add the group case study after the contribution and evidence are available, then run the Release checks. [Draft PR](https://github.com/BombayV/is373-portfolio/pull/1).
+
+## Review 2 — current submission record
+
+[Hosted portfolio](https://portfolio.bombayv.com/) includes the introduction, UI/application target direction, Work/Approach/Contact navigation, NJIT course planner, historical hosting project, and group planning case study. The group card links the existing repository, responsibilities, and issue. Its implementation remains in progress.
+
+[Employer-to-design explanation](portfolio-plan.md#employer-posting-and-the-built-design) maps J02’s full-stack delivery and communication responsibilities to the featured demo/code/evidence links. AI drafted the mapping using the original posting.
+
+Changed: course planner replaces lab guide copy, group contribution links replace the placeholder, and the Approach section names the employer influence. Learner browser observation remains pending.
