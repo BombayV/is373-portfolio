@@ -39,3 +39,15 @@ Build November 24; Checked Release December 3; Improve December 10. Actual human
 [Employer-to-design explanation](portfolio-plan.md#employer-posting-and-the-built-design) maps J02’s full-stack delivery and communication responsibilities to the featured demo/code/evidence links. AI drafted the mapping using the original posting.
 
 Changed: course planner replaces lab guide copy, group contribution links replace the placeholder, and the Approach section names the employer influence. Learner browser observation remains pending.
+
+## Review 3 — checked release
+
+[Hosted portfolio](https://portfolio.bombayv.com/) · [Actual link and browser checks](review-3-checks.json).
+
+AI opened the portfolio and checked its individual and group case-study destinations, project/evidence links, and GitHub contact link. All ten unique external destinations returned HTTP 200. Tab reached all 16 page links; Enter activated navigation and opened the GitHub contact destination. The keyboard path reached both case studies and their evidence links.
+
+At a 390 by 844 browser viewport, the course-planner card and links remained readable; measured document width equaled viewport width, with no horizontal overflow. This is browser simulation. Physical-phone observation remains pending. Group implementation remains labeled in progress. The employer/design explanation and AI assistance remain disclosed.
+
+Changed: added this release record and actual checks. Next: learner reads the portfolio on a phone and reports whether the project and contact links are usable.
+
+Learner feedback in this chat: “I would just move the top links into a hamburger with sidebar.” AI implemented a mobile menu button and right-side modal navigation. Hosted AI retest at 390 × 844 verified keyboard opening, focus in the dialog, Work navigation with automatic close, Escape and focus return, and no horizontal overflow. Versioned asset links corrected a stale-stylesheet problem found during retest. A learner phone retest of the changed menu remains pending.
