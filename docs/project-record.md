@@ -69,3 +69,7 @@ On December 7, the learner requested LinkedIn, an About section inspired by bomb
 AI hosted browser checks after publication confirmed the About text, loaded portrait, and the supplied LinkedIn URL. Layout widths of 390 and 720 pixels matched document scroll widths, and the 720-pixel sidebar opened by keyboard and closed with Escape. The final demo page retained both article links and displayed LinkedIn in its footer.
 
 The December 7 course expansion updated the portfolio card, final page, and RAG article to describe 16 selected IT courses. The article links the new 48-chunk import and actual expanded-course traces. Earlier restart checks remain historical evidence for the previous 12-chunk collection.
+
+## Group publication update — December 8
+
+The group runtime is now hosted and merged into main. BombayV reported publishing the first checklist. An AI-operated public API check confirmed published version 2 under account BombayV with the actual review note and citations. The group article now records that decision. Original research issue #1 is closed with evidence; final issue #2 retains pending teammate live feedback/change/retest. Earlier planned/pending entries above describe their historical checkpoint.

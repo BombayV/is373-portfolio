@@ -10,4 +10,4 @@
 
 The working implementation is on `codex/review-2-build`. `site/` is served by the supplied nginx Dockerfile behind the existing Traefik route. The final page keeps its URL through Improve.
 
-AI implementation, owner feedback, technical checks, and pending classmate review are attributed in the articles. Group runtime behavior remains planned. Private career reflections and credentials stay out of the public repository.
+AI implementation, owner feedback, technical checks, and pending classmate review are attributed in the articles. The group system is hosted, with the first guide published; teammate live review remains pending. Private career reflections and credentials stay out of the public repository.
