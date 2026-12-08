@@ -35,3 +35,7 @@ The learner adopted a next action to finalize the evidence-first outline by Nove
 ## Observable checks planned
 
 A reader can identify the target direction; open a project and its evidence; reach public case studies without an account; navigate links by keyboard; read the layout at narrow mobile width. Real human feedback/change/retest is required at Improve, not claimed now.
+
+## Employer posting and the built design
+
+AI-authored explanation using the saved J02 research, rechecked November 29, 2026. The [Munich Re Software Engineer, US Life (2027 Permanent) posting](https://careers.munichre.com/en/job/new-york/software-engineer-us-life-2027-permanent/3342/44485912576) emphasizes full-stack delivery, Git/PRs, and written communication. Those responsibilities informed an evidence-first layout. The featured NJIT planner card puts a live interface beside code, citations, and query checks so a reviewer can follow a feature from interaction to evidence. The group card identifies my planned responsibilities and links the shared record and source-research issue. Clear status labels distinguish working individual features from the planned group implementation. The existing lightweight static interface was retained for this portfolio.

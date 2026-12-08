@@ -1,0 +1,151 @@
+{
+  "executed_at": "2026-12-08T03:46:57.572284+00:00",
+  "environment": "AI public HTTPS checks",
+  "pages": [
+    {
+      "page": "/final.html",
+      "status": 200
+    },
+    {
+      "page": "/articles/portfolio.html",
+      "status": 200
+    },
+    {
+      "page": "/articles/course-planner.html",
+      "status": 200
+    },
+    {
+      "page": "/articles/group.html",
+      "status": 200
+    }
+  ],
+  "destinations": [
+    {
+      "url": "https://careers.munichre.com/en/job/new-york/software-engineer-us-life-2027-permanent/3342/44485912576",
+      "status": 200
+    },
+    {
+      "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-group-project",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-group-project/commit/02f25e0",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-group-project/issues/1",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-portfolio/blob/codex/review-2-build/docs/portfolio-plan.md",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-portfolio/blob/codex/review-2-build/docs/project-record.md",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-portfolio/blob/codex/review-2-build/docs/review-3-checks.json",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-portfolio/commit/730ecd5",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-portfolio/issues/2",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-portfolio/tree/codex/review-2-build",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-rag-app/actions/runs/46351132409",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-rag-app/blob/codex/review-2-build/corpus/manifest.json",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-rag-app/blob/codex/review-2-build/corpus/njit-it-202.md",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-rag-app/blob/codex/review-2-build/docs/project-record.md",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-rag-app/blob/codex/review-2-build/docs/review-3-checks.json",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-rag-app/blob/codex/review-2-build/docs/review-3-setup.md",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-rag-app/commit/1b4bef2",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-rag-app/issues/2",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-rag-app/tree/codex/review-2-build",
+      "status": 200
+    },
+    {
+      "url": "https://portfolio.bombayv.com/",
+      "status": 200
+    },
+    {
+      "url": "https://portfolio.bombayv.com/articles/course-planner.html",
+      "status": 200
+    },
+    {
+      "url": "https://portfolio.bombayv.com/articles/group.html",
+      "status": 200
+    },
+    {
+      "url": "https://portfolio.bombayv.com/articles/portfolio.html",
+      "status": 200
+    },
+    {
+      "url": "https://portfolio.bombayv.com/evidence/final-demo-checks.json",
+      "status": 200
+    },
+    {
+      "url": "https://portfolio.bombayv.com/evidence/final-stored-chunk.json",
+      "status": 200
+    },
+    {
+      "url": "https://portfolio.bombayv.com/final.html",
+      "status": 200
+    },
+    {
+      "url": "https://rag.bombayv.com/",
+      "status": 200
+    }
+  ],
+  "browser": {
+    "desktop": "Final page, individual articles, and group article opened. Original catalog citation opened; Courses tab showed IT 202 prerequisites.",
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "scroll_width": 390,
+      "tested_page": "/articles/course-planner.html",
+      "keyboard": "Enter opened menu and focused Close; Escape returned to article."
+    }
+  },
+  "peer_review": "Pending. Learner confirmed no classmate review of individual projects."
+}

@@ -1,0 +1,79 @@
+{
+  "executed_at": "2026-11-30T04:02:09.976147+00:00",
+  "environment": "public hosted HTTPS checked by AI",
+  "homepage_status": 200,
+  "links": [
+    {
+      "url": "https://rag.bombayv.com/",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-rag-app/tree/codex/review-2-build",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-rag-app/blob/codex/review-2-build/docs/project-record.md#review-2--njit-course-planner",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/373_hosting",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/373_hosting/blob/main/SPEC.md",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-group-project",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-group-project#checkable-stories",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-group-project/issues/1",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV/is373-portfolio/blob/codex/review-2-build/docs/portfolio-plan.md#employer-posting-and-the-built-design",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/BombayV",
+      "status": 200
+    }
+  ],
+  "browser": {
+    "keyboard": "Tab reached all 16 links in document order, including individual and group evidence links. Enter activated Work and Contact navigation; Enter on the final GitHub contact link opened github.com/BombayV.",
+    "viewport_width": 390,
+    "viewport_height": 844,
+    "document_scroll_width": 390,
+    "visual": "Individual project text and links readable in phone-size browser screenshot",
+    "physical_phone": "Not checked"
+  },
+  "learner_feedback": "I would just move the top links into a hamburger with sidebar.",
+  "sidebar_change": {
+    "implemented": true,
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "scroll_width": 390
+    },
+    "hosted_retest": [
+      "Enter opens right-edge modal sidebar",
+      "Focus starts at Close button",
+      "Tab and Enter select Work and close sidebar",
+      "URL becomes #work",
+      "Escape closes menu and returns focus to opener",
+      "aria-expanded tracks open and closed states"
+    ],
+    "cache_fix": "Versioned stylesheet and script links load the new design for returning browsers",
+    "physical_phone_retest": "Learner approved appearance; device and navigation behavior not separately stated",
+    "learner_follow_up": {
+      "quote": "Sidebar looks good now.",
+      "establishes": "Learner approval of appearance",
+      "navigation_and_close": "AI browser checks; no separate learner report"
+    }
+  }
+}
