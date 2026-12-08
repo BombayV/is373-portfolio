@@ -10,3 +10,5 @@ header,footer,.project,#contact{border-color:#34413d}.section-title,.article-pag
 @media(max-width:600px){.about-section{margin:45px 22px 0;padding:40px 0;grid-template-columns:1fr;gap:22px}.about-portrait{max-width:330px}.about-copy h2{font-size:33px}header{gap:10px}.wordmark span{margin:0 7px}.desktop-nav{display:none}}
 
 @media(max-width:800px){.desktop-nav{display:none}.menu-toggle{display:flex;align-items:center;gap:8px}header{flex-direction:row;align-items:center}}
+
+.articles-section{margin:70px 40px 0;padding-bottom:25px}.articles-section .article-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.articles-section .article-card{display:flex;flex-direction:column}.articles-section h3{font-size:28px}.articles-section .article-card>a{margin-top:auto;font-size:15px;font-weight:600}.articles-section .article-card p{font-size:15px}@media(max-width:800px){.articles-section .article-grid{grid-template-columns:1fr}}@media(max-width:600px){.articles-section{margin:50px 22px 0}.articles-section .section-title{align-items:flex-start;gap:15px;flex-direction:column}}
