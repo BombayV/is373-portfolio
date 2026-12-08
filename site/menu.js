@@ -10,6 +10,6 @@ menu.addEventListener('close', () => menuButton.setAttribute('aria-expanded', 'f
 menu.querySelectorAll('a').forEach(link => {
   link.addEventListener('click', () => menu.close());
 });
-window.matchMedia('(min-width: 601px)').addEventListener('change', event => {
+window.matchMedia('(min-width: 801px)').addEventListener('change', event => {
   if (event.matches && menu.open) menu.close();
 });
