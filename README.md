@@ -1,9 +1,13 @@
-# IS373 portfolio
+# IS373 portfolio and individual final demo
 
-Review 1 planning repository. No website has been implemented or deployed here.
+[Final submission page](https://portfolio.bombayv.com/final.html) links both hosted individual project articles and the live NJIT course planner.
 
-- [1. Individual portfolio + career research](docs/project-record.md)
-- [2. Individual RAG app + technical research](https://github.com/BombayV/is373-rag-app/blob/main/docs/project-record.md)
-- [Assignment sources](docs/review-1-sources.md)
+- [Portfolio article](https://portfolio.bombayv.com/articles/portfolio.html)
+- [RAG app article](https://portfolio.bombayv.com/articles/course-planner.html)
+- [Group contribution article](https://portfolio.bombayv.com/articles/group.html)
+- [Existing individual record](docs/project-record.md#final-demo)
+- [Individual classmate review request](https://github.com/BombayV/is373-portfolio/issues/2)
 
-AI drafts and organizes research; personal experience, preferences and decisions require learner confirmation. Private career reflections belong in ignored `private/`, never in public Git history.
+The working implementation is on `codex/review-2-build`. `site/` is served by the supplied nginx Dockerfile behind the existing Traefik route. The final page keeps its URL through Improve.
+
+AI implementation, owner feedback, technical checks, and pending classmate review are attributed in the articles. Group runtime behavior remains planned. Private career reflections and credentials stay out of the public repository.

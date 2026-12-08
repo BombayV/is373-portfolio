@@ -53,3 +53,9 @@ Changed: added this release record and actual checks. Next: learner reads the po
 Learner feedback in this chat: “I would just move the top links into a hamburger with sidebar.” AI implemented a mobile menu button and right-side modal navigation. Hosted AI retest at 390 × 844 verified keyboard opening, focus in the dialog, Work navigation with automatic close, Escape and focus return, and no horizontal overflow. Versioned asset links corrected a stale-stylesheet problem found during retest. A learner phone retest of the changed menu remains pending.
 
 Learner follow-up after the sidebar change: “Sidebar looks good now.” This confirms approval of its appearance. The learner did not separately report navigation or closing behavior; those results above are AI browser checks.
+
+## Final demo
+
+[Final submission page](https://portfolio.bombayv.com/final.html) · [Portfolio article](https://portfolio.bombayv.com/articles/portfolio.html) · [Individual review request](https://github.com/BombayV/is373-portfolio/issues/2).
+
+The final page links both individual articles and the live projects. AI drafted the articles from existing records and actual checks. The learner confirmed on December 7 that no classmate has reviewed either individual project; Jiyeon is working on the group project. Individual peer review remains pending. Existing owner sidebar feedback and AI prerequisite checks remain accurately attributed. Group runtime implementation is still planned.
